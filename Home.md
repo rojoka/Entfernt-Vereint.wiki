@@ -56,14 +56,6 @@ Fernwartung (optional)
     Download https://anydesk.com/de/downloads/linux → Debian / Ubuntu / Mint (32 Bit)
     DEB-Paket anklicken
     Installieren (sudo passwort eingeben)
-    Rotes Icon oben rechts anklicken
-    4 Striche oben rechts → Settings → Security
-    Unlock Security Settings -(sudo passwort eingeben)
-    Allow allways
-    Allow unattended access
-    Passwort vergeben
-    allow other computers to save login information for this computer → Deaktivieren
-    (optional) Knownhosts
 
 Autostart
 
