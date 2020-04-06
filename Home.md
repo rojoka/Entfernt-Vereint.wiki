@@ -37,6 +37,7 @@ Einstellungen Chromium
     Datenschutz & Sicherheit → Website-Einstellungen
     Kamera → Nicht nachfragen
     Mikrofon → Nicht nachfragen
+    Man wird nach einem Passwort für keyring gefragt, diese Abfrage mit Enter bestätigen (ohne Eingabe eines Passworts)
 
 Installation und erste Konfiguration der App
 
@@ -76,11 +77,3 @@ Autostart
     Comment=Start for Jitsi
     Exec=/home/dingfabrik/start_jitsi.sh
     Terminal=FALSE
-
-Keyring deaktivieren
-
-    Konsole öffnen
-    rm .local/share/keyring/*
-    Chromium starten und wieder schliessen
-    Man wird nach einem Passwort für keyring gefragt, diese Abfrage mit Enter bestätigen (ohne Eingabe eines Passworts)
-    Chromium schliessen
