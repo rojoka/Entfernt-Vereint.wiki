@@ -66,7 +66,7 @@ Autostart
     Type=Application
     Name=JitsiStart
     Comment=Start for Jitsi
-    Exec=/home/dingfabrik/start_jitsi.sh
+    Exec=/home/freifunk/start_jitsi.sh
     Terminal=FALSE
     EOF
 
