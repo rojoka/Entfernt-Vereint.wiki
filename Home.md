@@ -41,7 +41,7 @@ Einstellungen Chromium
 Installation und erste Konfiguration der App
 
     Konsole Öffnen (STRG + T)
-    git clone https://github.com/dingfabrik/Entfernt-Vereint.git
+    git clone https://github.com/rojoka/Entfernt-Vereint.git
     cd Entfernt-Vereint/
     python3 menu.py (dann das Programm wieder schließen)
     Nun die namen.txt editieren (nano namen.txt)
@@ -58,9 +58,17 @@ Fernwartung (optional)
 Autostart
 
     Konsole öffnen
-    cp ./Entfernt-Vereint/start_jits.sh ./
+    cp ./Entfernt-Vereint/start_jitsi.sh ./
     chmod +x start_jitsi.sh
-    nachfolgende Zeilen eingeben nach start: sudo nano /etc/xdg/autostart/jitsiStart.desktop 
+
+    sudo cat <<EOF >> /etc/xdg/autostart/jitsiStart.desktop
+    [Desktop Entry]
+    Type=Application
+    Name=JitsiStart
+    Comment=Start for Jitsi
+    Exec=/home/dingfabrik/start_jitsi.sh
+    Terminal=FALSE
+    EOF
 
     [Desktop Entry]
     Type=Application
