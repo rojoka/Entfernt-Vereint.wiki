@@ -27,9 +27,7 @@ Reboot
     Konsole Öffnen (STRG + T)
     sudo apt-get update
     sudo apt-get upgrade -y
-    sudo apt-get install git
-    sudo apt-get install python3-tk
-    sudo apt-get install chromium-browser
+    sudo apt-get install git python3-tk chromium-browser -y
 
 Einstellungen Chromium
 
