@@ -62,7 +62,8 @@ Autostart
     cp ./Entfernt-Vereint/start_jitsi.sh ./
     chmod +x start_jitsi.sh
 
-    sudo cat <<EOF >> /etc/xdg/autostart/jitsiStart.desktop
+    Als root ausführen:
+    cat <<EOF >> /etc/xdg/autostart/jitsiStart.desktop
     [Desktop Entry]
     Type=Application
     Name=JitsiStart
@@ -71,9 +72,3 @@ Autostart
     Terminal=FALSE
     EOF
 
-    [Desktop Entry]
-    Type=Application
-    Name=JitsiStart
-    Comment=Start for Jitsi
-    Exec=/home/dingfabrik/start_jitsi.sh
-    Terminal=FALSE
